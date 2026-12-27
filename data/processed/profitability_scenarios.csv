@@ -1,0 +1,5 @@
+Scenario,Revenue,Expenses,Profit
+Normal,90,60,30
+High Rider Cost,90,70,20
+High Discount,90,70,20
+Both Increased,90,80,10

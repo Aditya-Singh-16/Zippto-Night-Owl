@@ -1,0 +1,21 @@
+
+# Python environment
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Large database file
+data/processed/zippto_night_owl.db
+
+# Temporary files
+.DS_Store
+Thumbs.db

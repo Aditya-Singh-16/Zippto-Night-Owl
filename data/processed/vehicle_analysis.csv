@@ -1,0 +1,4 @@
+Type_of_vehicle,total_orders,avg_delivery_time,avg_distance_km
+electric_scooter,3096,24.56,9.74
+scooter,12926,24.81,9.83
+motorcycle,22942,27.85,9.73

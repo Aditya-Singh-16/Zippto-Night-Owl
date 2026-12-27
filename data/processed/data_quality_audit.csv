@@ -1,0 +1,4 @@
+Stage,Records,Records_Removed
+Raw orders,340249,0.0
+After duplicate order ID removal,336547,3702.0
+After test order exclusion,335647,900.0

@@ -1,0 +1,4 @@
+City,total_orders,avg_delivery_time,avg_distance_km
+Semi-Urban,146,49.69,12.88
+Metropolitian,30036,27.45,9.94
+Urban,8782,23.24,9.12
